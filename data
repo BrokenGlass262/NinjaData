@@ -49,8 +49,8 @@
         "endDate": [2026, 9, 20]
     }, {
         "id": 7,
-        "startDate": [2026, 12, 11],
-        "endDate": [2027, 1, 22]
+        "startDate": [2027, 1, 8],
+        "endDate": [2027, 1, 31]
     }],
     "blacklistedVersion": []
 }
