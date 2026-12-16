@@ -15,14 +15,12 @@
     "streamDate": [2026, 8, 30],
     "charityCodes": [],
     "riddle": [
-{ "id":155, "question": "I have a mouth but cannot speak.<br>I have a bed but never sleep.<br>I run forever but have no legs.<br>What am I?", "answer":"river", "author":"SonnyE"},
-{ "id":156, "question": "I have a heart that never beats, and a bed that never sleeps. I can run for miles without any legs, yet I have no feet to stumble. If I get too angry, I’ll take your house; if I get too weak, you’ll go thirsty.", "answer":"river", "author":"TheChampTF"},
-{ "id":157, "question": "I was born underground and I have eyes, yet I cannot see. What am I?", "answer":"potato", "author":"Gabi"},
-{ "id":158, "question": "I don't have wings, but I can fly. What am I?", "answer":"time", "author":"Commahaedeen"},
+        { "id":158, "question": "I don't have wings, but I can fly. What am I?", "answer":"time", "author":"Commahaedeen"},
 { "id":159, "question": "What can be full but never overflows?", "answer":"moon", "author":"Gabi"},
-{ "id":160, "question": "You go at red, but stop at green. What am i?", "answer":"watermelon", "author":"Trille"},
-{ "id":161, "question": "You can easily break me without a touch, and repair me without using any tools. What am I?", "answer":"trust", "author":"thitz"}
-],
+{ "id":160, "question": "You waited many moons to see my addition. I was delayed many times, yet here I am. What am I?", "answer":"personal dojo", "author":""},
+{ "id":161, "question": "You go at red, but stop at green. What am I?", "answer":"watermelon", "author":"Trille"},
+{ "id":162, "question": "You can easily break me without a touch, and repair me without using any tools. What am I?", "answer":"trust", "author":"thitz"}
+    ],
     "seasonalEvent": [{
         "id": 1,
         "startDate": [2025, 8, 24],
