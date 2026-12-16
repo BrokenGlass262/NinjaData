@@ -14,13 +14,47 @@
     "dailyBonusTypeB": [1, 2, 9, 3, 4, 6, 5],
     "streamDate": [2026, 8, 30],
     "charityCodes": [],
-    "riddle": [
-        { "id":158, "question": "I don't have wings, but I can fly. What am I?", "answer":"time", "author":"Commahaedeen"},
-{ "id":159, "question": "What can be full but never overflows?", "answer":"moon", "author":"Gabi"},
-{ "id":160, "question": "You waited many moons to see my addition. I was delayed many times, yet here I am. What am I?", "answer":"personal dojo", "author":""},
-{ "id":161, "question": "You go at red, but stop at green. What am I?", "answer":"watermelon", "author":"Trille"},
-{ "id":162, "question": "You can easily break me without a touch, and repair me without using any tools. What am I?", "answer":"trust", "author":"thitz"}
-    ],
+   "riddle": [{
+        "id": 158,
+        "question": "I don't have wings, but I can fly. What am I?",
+        "answer": "time",
+        "author": "Commahaedeen"
+    }, {
+        "id": 159,
+        "question": "What can be full but never overflows?",
+        "answer": "moon",
+        "author": "Gabi"
+    }, {
+        "id": 160,
+        "question": "You waited many moons to see my addition, I was delayed numerous times, yet here I stand.<br>What am I?",
+        "answer": "personal dojo",
+        "author": ""
+    }, {
+        "id": 161,
+        "question": "You can easily break me without a touch, and repair me without using any tools<br>What am I?",
+        "answer": "trust",
+        "author": "thitz"
+    }, {
+        "id": 162,
+        "question": "In the morning I walk with four legs, at noon I walk with two legs, and at night I walk with three legs.<br>What am I?",
+        "answer": "human",
+        "author": "Dale Vandermeer"
+    }, {
+        "id": 163,
+        "question": "I wear a tuxedo to the frozen sea, I have wings that swim instead of fly, and I slide on my belly through the snow<br>What am I?",
+        "answer": "penguin",
+        "author": "TheChampTF"
+    }, {
+        "id": 164,
+        "question": "I have a trunk but no luggage, a crown but no kingdom, and I keep my age in rings.<br>What am I?",
+        "answer": "tree",
+        "author": "kaaabomYT"
+    }, {
+        "id": 165,
+        "question": "Deep in the dark of the heavy earth,<br>Where sixteen tons measure a day’s hard worth.<br>Midas grows bored staring into these veins,<br>Where his fabled touch yields no further gains.<br>What am I?",
+        "answer": "Goldmine",
+        "author": "Omga4000"
+    }],
     "seasonalEvent": [{
         "id": 1,
         "startDate": [2025, 8, 24],
