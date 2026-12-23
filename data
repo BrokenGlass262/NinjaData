@@ -1,7 +1,7 @@
 {
     "android": [8, 0, 2],
     "steam": [8, 0, 2],
-    "ios": [8, 0, 0],
+    "ios": [8, 0, 2],
     "dailyBonusBonus": [0, 7.5, 15, 5, 15, 10, 10, 15, 10, 10],
     "charityEvent": false,
     "charityStreamOnline": false,
